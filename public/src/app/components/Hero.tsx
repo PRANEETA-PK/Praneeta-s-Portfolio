@@ -67,7 +67,7 @@ export function Hero() {
           <div className="relative">
             <div className="aspect-square rounded-3xl overflow-hidden shadow-2xl shadow-pink-500/30 border-4 border-pink-500">
               <img
-                src="/src/imports/image.png"
+                src="/image.png"
                 alt="Praneeta P K"
                 className="w-full h-full object-cover"
               />
